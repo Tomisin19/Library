@@ -59,7 +59,7 @@ submitBook.addEventListener("click", (e) => {
   titleInput.value = "";
   authorInput.value = "";
   pagesInput.value = "";
-  statusInput.value = "yes"; // reset to default option if you want
+  statusInput.value = "yes";
 });
 
 function display() {
@@ -74,7 +74,7 @@ function display() {
     pagesP.innerText = `📄 Pages: ${book.noOfPages}`;
     let progressP = document.createElement("p");
     progressP.innerText = `📚 Status: ${book.readOrNot ? "Read" : "Not Read"}`;
-    progressP.className = book.readOrNot ? "read" : "notRead"; // set class
+    progressP.className = book.readOrNot ? "read" : "notRead";
 
     // Create the button container
     let btnContainer = document.createElement("div");
@@ -97,11 +97,11 @@ function display() {
     books.appendChild(newCard);
 
     readOrNotBtn.addEventListener("click", () => {
-      book.readOrNot = !book.readOrNot; // toggle status
+      book.readOrNot = !book.readOrNot;
       progressP.innerText = `📚 Status: ${
         book.readOrNot ? "Read" : "Not Read"
       }`;
-      progressP.className = book.readOrNot ? "read" : "notRead"; // update class
+      progressP.className = book.readOrNot ? "read" : "notRead";
     });
 
     deleteBtn.addEventListener("click", () => {

@@ -175,8 +175,8 @@ select{
 }
 
 .read {
-    background-color: #5cd798;      /* soft green */
-    color: #033728;                 /* dark green text */
+    background-color: #5cd798;      
+    color: #033728;                 
     padding: 0.2rem 0.7rem;
     border-radius: 12px;
     display: inline-block;
