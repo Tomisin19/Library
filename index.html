@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="./style.css" rel="stylesheet">
+</head>
+<body>
+    <div class="content">
+    <div class="form">
+        <h1>Library</h1>
+        <form>
+            <label>Title</label>
+            <input type="text" id="titleInput" required>
+            <label>Author</label>
+            <input type="text" id="authorInput" required>
+            <label>Number of Pages</label required>
+            <input type="number" id="pagesInput">
+            <label> Have you read this book?</label required>
+            <select id="statusInput">
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+            </select>            
+            <button type="submit" id="submit"> Add Book</button>
+            
+            
+            
+            
+        </form>
+    </div>
+    <div id="books">
+        <div class="card">
+            <p id ="title">Title: </p>
+            <p id ="author">Author: </p>
+            <p id ="pages">Pages: </p>
+            <div class ="bookBtn">
+            <button id ="readOrNot" class="status">Read</button>
+            <button id ="delete" class="delete">Delete</button>
+            </div>
+        </div>
+    </div>
+    </div>
+
+<script src="./script.js"></script>
+</body>
+</html>
